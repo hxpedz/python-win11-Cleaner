@@ -1,0 +1,2 @@
+# Win11 Cleaner uses only the Python standard library, so nothing is listed here.
+# Add one package per line if that changes, then run: python installer.py
